@@ -1,0 +1,449 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.parent-header {
+    position: fixed;
+    left: 50px;
+    width: 1170px;
+    height: 810px;
+    top: 20px;
+}
+
+.parent-header__nav {
+    float: left;
+    width: 130px;
+    height: 36px;
+}
+.parent-header__nav--list {
+    display: flex;
+    position:absolute;
+    width: 245px;
+    height: 50px;
+    top: 10px;
+    left: 700px;
+    gap: 20px;
+    list-style: none;
+}
+.parent-main {
+    position: relative;
+    width: 1170px;
+    height: 529px;
+    left: 50px;
+    top: 200px;
+}
+.parent-main__image {
+    position: absolute;
+    width: 560px;
+    height: 400px;
+    left: 440px;
+    bottom: 260px;  
+}
+.parent-main__close {
+    position:absolute;
+    top: -30px;
+    text-decoration: none;
+}
+.parent-main__h1 {
+   position:relative;
+   top: -5px;
+   text-decoration: none; 
+}
+.parent-main__attribute {
+    position: relative;
+    display: flex;
+    top: 30px;
+    height: 60px;
+    width: 336px;
+    text-decoration: none;
+    color: white;
+    background-color: #FF7F57;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Avenir Next';
+    font-size: 17px;
+}
+.hero {
+    width: 1170px;
+    height: 430px;
+}
+.hero__main {
+    width: 1170px;
+    height: 306px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero__encapsulation {
+    display: flex;
+    width: 1145px;
+    height: 190px;
+    padding-left: 35px;
+}
+
+.Number1, .Number2, .Number3 {
+    width: 370px;
+    height: 200px;
+    margin-top: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero__Our-Services {
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.Number1 h2,
+.Number2 h2,
+.Number3 h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 370px;
+    height: 27px;
+    color: #3B4D6C;
+}
+.Number1 img,
+.Number2 img,
+.Number3 img {
+    display: flex;
+    width: 64px;
+    height: 64px;
+    position: relative;
+    left: 150px;
+    justify-content: center;
+    align-items: center;
+}
+.Number1 p,
+.Number2 p,
+.Number3 p {
+    display: flex;
+    width: 370px;
+    height: 81px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Second-Nav {
+    display: flex;
+    width: 1170px;
+    height: 205px;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F6F7;
+}
+
+.Second-Nav__First {
+    width: 211px;
+    height: 85px;
+    margin-right: 125px;
+    padding-top: 30px;
+}
+
+.Second-Nav__Second {
+    width: 147px;
+    height: 85px;
+    margin-right: 157px;
+    padding-top: 30px;
+}
+.Second-Nav__Third {
+    width: 135px;
+    height: 85px;
+    padding-top: 30px;
+
+}
+
+.Second-Nav__First p,
+.Second-Nav__Second p,
+.Second-Nav__Third p {
+    color: #2557AB;
+}
+.Second-Nav__First--Mod1, 
+.Second-Nav__First--Mod2,
+.Second-Nav__First--Mod3 {
+    color: #FF7F57;
+}
+
+.About-Us {
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+    width: 970px;
+    height: 500px;
+    align-items: center;
+}
+
+.About-Us__1st {
+    width: 111px;
+    height: 22px;
+}
+.About-Us__First-Section {
+    display: flex;
+    flex-direction: column;
+    float: left;
+    padding-top: 30px;
+    position: relative;
+    right: 290px;
+    width: 370px;
+    height: 200px;
+}
+.About-Us__First-Section h3 {
+    height: 60px;
+    display: flex;
+    float: left;
+}
+
+.About-Us__Second-Section {
+    display: flex;
+    position: relative;
+    left: 200px;
+    bottom: 160px;
+    flex-direction: column;
+    width: 570px;
+    height: 270px;
+}
+.About-Us__Images {
+    position: relative;
+    bottom: 125px;
+}
+
+.About-Us__Images--1 {
+    height: 66px;
+    width: 66px;
+}
+.About-Us__Images--2 {
+    width: 126px;
+    height: 38px;
+}
+.About-Us__Images--3 {
+    width: 274px;
+    height: 34px;
+}
+.About-Us__Images--4 {
+    width: 162px;
+    height: 23px;
+}
+.About-Us__Images--5 {
+    width: 52px;
+    height: 66px;
+}
+
+.About-Us__Images--1,
+.About-Us__Images--2,
+.About-Us__Images--3,
+.About-Us__Images--4,
+.About-Us__Images--5 {
+    position: relative;
+    margin-right: 50px;
+}
+
+.Relax {
+    width: 1170px;
+    height: 450px;
+    margin-top: 201px;
+    display: flex;
+    flex-direction: column;
+}
+.Relax__title {
+    width: 370px;
+    height: 104px;
+    margin-bottom: 20px;
+    margin-right: 100px;
+}
+.Relax__text {
+    width: 470px;
+    height: 81px;
+    margin-bottom: 20px;
+}
+.Relax__list {
+    width: 470px;
+    height: 105px;
+}
+.Relax__list img {
+    position: relative;
+    top: 20px;
+}
+.Relax__list1,
+.Relax__list2,
+.Relax__list3 {
+    text-decoration: none;
+    list-style: none;
+    width: 439px;
+    height: 27px;
+    margin-left: 15px;
+    position: relative;
+    left: 20px;
+}
+
+.Relax__main-image {
+    display: flex;
+    width: 600px;
+    height: 280px;
+    position: relative;
+    left: 450px;
+    bottom: 316px;
+}
+.Relax__main-image2 {
+    display: flex;
+    width: 600px;
+    height: 170px;
+    position: relative;
+    left: 450px;
+    bottom: 316px;
+}
+
+.Build-Web {
+    display: flex;
+    flex-direction: column;
+    width: 1170px;
+    height: 434px;
+    background-color: #FF7F57;
+    justify-content: center;
+    align-items: center;
+}
+
+.Build-Web h3 {
+    width: 194px;
+    height: 22px;
+    font-size: 16px;
+    color: white;
+}
+.Build-Web h1 {
+    display: flex;
+    width: 970px;
+    height: 63px;
+    font-size: 46px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.Build-Web p {
+    display: flex;
+    width: 770px;
+    height: 54px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.Build-Web a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 336px;
+    height: 60px;
+    margin-top: 20px;
+    background-color: #2557AB;
+    color: white;
+}
+.Field {
+    display: flex;
+    flex-direction: column;
+    width: 1170px;
+    height: 817px;
+    align-items: center;
+    background-color: #11364E;
+}
+.Field__Title {
+    width: 185px;
+    height: 52px;
+    color: white;
+    padding-top: 140px;
+}
+.Field__Info1 {
+    width: 371px;
+    height: 56px;
+    margin-top: 90px;
+}
+.Field__Info2 {
+    width: 371px;
+    height: 56px;
+    margin-top: 40px;
+}
+.Field__Info3 {
+    width: 371px;
+    height: 120px;
+    margin-top: 40px;
+}
+.Field__text1 {
+    width: 370px;
+    height: 18px;
+    font-size: 13px;
+    color: white;
+}
+.Field__Full-name--type {
+    margin-top: 10px;
+    border: none;
+    background-color: transparent;
+}
+.Field__Info1 hr {
+    width: 370px;
+    height: 1px;
+    border-color: gray;
+}
+
+.Field__text2 {
+    width: 370px;
+    height: 18px;
+    font-size: 13px;
+    color: white;
+}
+
+.Field__Email-Address--type {
+    border: none;
+    background-color: transparent;
+}
+
+.Field__Info2 hr {
+    width: 370px;
+    height: 1px;
+    border-color: gray;
+}
+
+.Field__text3 {
+    width: 370px;
+    height: 18px;
+    font-size: 13px;
+    color: white;
+}
+
+.Field__Info3 hr {
+    width: 370px;
+    height: 1px;
+    border-color: gray;
+    margin-top: 40px;
+}
+
+.Field__Your-Message--type {
+    margin-top: 10px;
+    border: none;
+    background-color: transparent;
+}
+
+.Field__Submit-Message--Button {
+    width: 370px;
+    height: 60px;
+    background-color: #FF7F57;
+    color: white;
+    font-size: 17px;
+}
+
+.About {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    width: 1170px;
+    height: 47px;
+    background-color: #13253A;
+}
+.About__text {
+    color: #FFFFFF;
+    text-decoration: none;
+}
